@@ -14,7 +14,8 @@ In my pinned repositories you will find Open Source projects related to the SDMX
 - [vtlengine](https://github.com/Meaningful-Data/vtlengine) is a complete VTL (Validation and Transformation Language) software to analyse, format and run VTL scripts.
 
 ### DPM
-- [xbridge](https://github.com/Meaningful-Data/xbridge) converts XBRL-XML into XBRL-CSV on EBA taxonomies 
+- [xbridge](https://github.com/Meaningful-Data/xbridge) converts XBRL-XML into XBRL-CSV on EBA taxonomies
+- [dpmcore](https://github.com/Meaningful-Data/dpmcore) a toolkit for DPM
 
 ## About me 🧑‍💻
 
