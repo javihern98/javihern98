@@ -8,7 +8,7 @@ In my pinned repositories you will find Open Source projects related to the SDMX
 
 ### SDMX
 - [pysdmx](https://github.com/bis-med-it/pysdmx) is an opinionated SDMX library with user-friendly functionalities to close the gap between IT and Stats
-- [sdmxthon](https://github.com/Meaningful-Data/sdmxthon) (Close to be deprecated) is a simple SDMX-ML 2.1 library to handle SDMX data and metadata
+- [sdmx-schemas](https://github.com/Meaningful-Data/sdmx-schemas) SDMX XSD and JSON schemas, direct copy from the official repositories in PyPi
 
 ### VTL
 - [vtlengine](https://github.com/Meaningful-Data/vtlengine) is a complete VTL (Validation and Transformation Language) software to analyse, format and run VTL scripts.
